@@ -4,7 +4,7 @@ nested path必须以 $ 在为nested类型的属性之前结尾（非常重要）
 🐖：一个嵌套表达式最多包含2个$符号<br/>
 
 比如mapping为
-```
+```json
 "mappings": {
     "apple": {
         "properties": {
@@ -37,7 +37,7 @@ nested path必须以 $ 在为nested类型的属性之前结尾（非常重要）
 }
 ```
 nested的sql示例
-```
+```sql
 select * from apple where $buyers.buyerName='小明'
 select * from apple where $buyers$family.son='小小明'
 ```
